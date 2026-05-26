@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Xcode / xcodebuild output
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Generated app icon (recreated by bundle-apollo.sh on build)
+Tools/Apollo.icns
